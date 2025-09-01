@@ -5,6 +5,6 @@ int main()
     int length, width, area;
     scanf("%d %d", &length, &width);
     area = length * width;
-    printf("%d\n", area);
+    printf("The Area is %d\n", area);
     return(0);
 }
